@@ -1,5 +1,7 @@
 import About from "@/sections/About";
 import CaseStudies from "@/sections/CaseStudies";
+import CTASection from "@/sections/CTA";
+import Footer from "@/sections/Footer";
 import Hero from "@/sections/Hero";
 import Projects from "@/sections/Projects";
 import WorkExperience from "@/sections/WorkExperince";
@@ -13,6 +15,8 @@ export default function Home() {
       <Projects/>
       <CaseStudies/>
       <WorkExperience/>
+      <CTASection/>
+      <Footer/>
     </main>
   );
 }
