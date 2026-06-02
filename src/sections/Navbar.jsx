@@ -2,10 +2,13 @@
 
 import { useState, useEffect } from "react";
 import { FiArrowUpRight } from "react-icons/fi";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -27,21 +30,21 @@ const Navbar = () => {
   }, [isOpen]);
 
   const navLinks = [
-    { name: "Home", href: "#home" },
-    { name: "About", href: "#about" },
-    { name: "Projects", href: "#projects" },
-    { name: "Services", href: "#services" },
-    { name: "Contact", href: "#contact" },
+    { name: "Home", href: "/" },
+    { name: "About", href: "/about" },
+    { name: "Projects", href: "/projects" },
+    { name: "Services", href: "/services" },
+    { name: "Contact", href: "/contact" },
   ];
 
   const handleLinkClick = (href) => {
     setIsOpen(false);
-    setTimeout(() => {
-      const element = document.querySelector(href);
-      if (element) {
-        element.scrollIntoView({ behavior: "smooth" });
-      }
-    }, 600);
+  };
+
+  const isActive = (href) => {
+    if (href === "/" && pathname === "/") return true;
+    if (href !== "/" && pathname.startsWith(href)) return true;
+    return false;
   };
 
   return (
@@ -49,26 +52,15 @@ const Navbar = () => {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 px-6 md:px-12 py-6 flex items-center justify-between transition-all duration-500 ${
           scrolled && !isOpen
-            ? "bg-transparent backdrop-blur-md  "
+            ? "bg-transparent backdrop-blur-md"
             : "bg-transparent py-2"
         }`}
       >
-        <a
-          href="#home"
-          className="relative z-50"
-          onClick={(e) => {
-            e.preventDefault();
-            handleLinkClick("#home");
-          }}
-        >
-          <h1
-            className={`text-2xl md:text-3xl  tracking-tighter transition-colors duration-500 ${
-              isOpen ? "text-white" : "text-white"
-            }`}
-          >
+        <Link href="/" className="relative z-50">
+          <h1 className="text-2xl md:text-3xl tracking-tighter text-white">
             Shahzaib
           </h1>
-        </a>
+        </Link>
 
         <button
           onClick={() => setIsOpen(!isOpen)}
@@ -122,18 +114,23 @@ const Navbar = () => {
                 }s`,
               }}
             >
-              <a
+              <Link
                 href={link.href}
-                onClick={(e) => {
-                  e.preventDefault();
-                  handleLinkClick(link.href);
-                }}
-                className="group flex items-center gap-4 text-white hover:translate-x-5 transition-transform duration-300"
+                onClick={() => handleLinkClick(link.href)}
+                className={`group flex items-center gap-4 transition-transform duration-300 ${
+                  isActive(link.href)
+                    ? "text-white"
+                    : "text-white/60 hover:text-white hover:translate-x-5"
+                }`}
               >
                 <span className="text-sm text-white/40 font-mono">
                   0{index + 1}
                 </span>
-                <span className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter hover:text-white/80 transition-colors duration-300">
+                <span className={`text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter transition-colors duration-300 ${
+                  isActive(link.href)
+                    ? "text-white"
+                    : "hover:text-white/80"
+                }`}>
                   {link.name}
                 </span>
                 <FiArrowUpRight
@@ -141,7 +138,7 @@ const Navbar = () => {
                     isOpen ? "opacity-0 group-hover:opacity-100" : "opacity-0"
                   }`}
                 />
-              </a>
+              </Link>
             </div>
           ))}
         </div>
