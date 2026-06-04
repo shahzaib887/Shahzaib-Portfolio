@@ -7,39 +7,31 @@ function About() {
       className="relative w-full bg-black py-24 md:py-32 lg:py-40 px-6 md:px-10"
     >
       <div className="max-w-5xl mx-auto">
-        {/* Main Statement */}
-        <h2 className="font-['Inter-regular'] text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.15] tracking-tight">
-          At Conquer, we are a team of{" "}
-          <span className="text-white/40">
-            creative strategists, performance marketers, and digital builders
-          </span>{" "}
-          who work with one goal —{" "}
-          <span className="text-white">your growth.</span>
-        </h2>
+        <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-12 lg:gap-16">
+          <div>
+            <h2 className="font-['Inter-regular'] text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.15] tracking-tight">
+              I am Shahzaib Khan, a CMS developer based in Karachi, Pakistan.
+            </h2>
+            <p className="font-['Inter-regular'] text-white/50 text-lg md:text-xl leading-relaxed mt-10 max-w-3xl">
+              I work on WordPress, Webflow, Wix, and Adobe Experience Manager projects, helping businesses build websites that look professional and work smoothly across devices.
+            </p>
+            <p className="font-['Inter-regular'] text-white/50 text-base md:text-lg leading-relaxed mt-6 max-w-2xl">
+              I focus on clean execution, practical structure, and reliable results.
+            </p>
+          </div>
 
-        {/* Second Paragraph */}
-        <p className="font-['Inter-regular'] text-white/50 text-lg md:text-xl lg:text-2xl leading-relaxed mt-10 md:mt-14 max-w-3xl">
-          From building your brand identity from scratch to running campaigns
-          that actually convert, we handle it all under one roof.
-        </p>
-
-        {/* Third Paragraph */}
-        <p className="font-['Inter-regular'] text-white/50 text-base md:text-lg leading-relaxed mt-6 md:mt-8 max-w-2xl">
-          We don't believe in generic solutions. Every brand is different and
-          deserves a strategy built for them. That's why our clients don't just
-          see results — they feel the difference.
-        </p>
-
-        {/* CTA Button */}
-        <a
-          href="#contact"
-          className="mt-12 md:mt-16 inline-flex items-center gap-2 px-6 py-2.5 bg-white text-black font-['Inter'] text-xs tracking-wide rounded-full hover:bg-white/90 transition-all duration-300 hover:scale-105 active:scale-95 group"
-        >
-          Work With Us
-          <span className="transition-transform duration-300 group-hover:translate-x-1">
-            →
-          </span>
-        </a>
+          <div className="rounded-3xl border border-white/[0.06] bg-white/[0.02] p-8">
+            <h3 className="font-['c'] text-white text-2xl mb-6">Highlights</h3>
+            <ul className="space-y-4 text-white/60 text-sm md:text-base">
+              <li>WordPress and CMS development</li>
+              <li>Custom theme and plugin work</li>
+              <li>Responsive and mobile-friendly layouts</li>
+              <li>Website speed and performance optimization</li>
+              <li>Cross-browser and cross-device compatibility</li>
+              <li>Collaboration with design and content teams</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
   );

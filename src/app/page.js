@@ -8,8 +8,8 @@ import WorkExperience from "@/sections/WorkExperince";
 import Image from "next/image";
 
 export const metadata = {
-  title: "Shahzaib | CMS Developer & Designer",
-  description: "Passionate CMS Developer and designer crafting beautiful digital experiences with WordPress, Shopify, and modern web technologies.",
+  title: "Shahzaib | CMS & Web Developer",
+  description: "CMS developer based in Karachi, Pakistan. I build and maintain clean, fast websites with WordPress, Webflow, Wix, Adobe Experience Manager, and custom CMS solutions.",
 };
 
 export default function Home() {

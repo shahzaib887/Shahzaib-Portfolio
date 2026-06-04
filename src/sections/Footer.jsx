@@ -15,7 +15,7 @@ function Footer() {
         <div className="flex items-center gap-6">
           <Link href="/" className="font-['Inter-regular'] text-white/30 text-xs hover:text-white/60 transition-colors duration-300">Home</Link>
           <Link href="/about" className="font-['Inter-regular'] text-white/30 text-xs hover:text-white/60 transition-colors duration-300">About</Link>
-          <Link href="/projects" className="font-['Inter-regular'] text-white/30 text-xs hover:text-white/60 transition-colors duration-300">Work</Link>
+          <Link href="/projects" className="font-['Inter-regular'] text-white/30 text-xs hover:text-white/60 transition-colors duration-300">Projects</Link>
           <Link href="/contact" className="font-['Inter-regular'] text-white/30 text-xs hover:text-white/60 transition-colors duration-300">Contact</Link>
         </div>
 

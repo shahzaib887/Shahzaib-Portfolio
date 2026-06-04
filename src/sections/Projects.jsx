@@ -3,21 +3,21 @@ import React from 'react'
 const projects = [
   {
     id: 1,
-    title: 'Zupiter',
-    tags: ['Product Design', 'Web Design'],
-    image: 'https://i.pinimg.com/736x/dc/5f/c6/dc5fc6a1b01f06e6e2be38d5a345136d.jpg',
+    title: 'WordPress Site Build',
+    tags: ['WordPress', 'Custom Theme'],
+    image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=600&fit=crop',
   },
   {
     id: 2,
-    title: 'Nexora',
-    tags: ['Product Design', 'Development'],
-    image: 'https://i.pinimg.com/1200x/c0/c0/09/c0c009cf166c59996310c17c5646eda8.jpg',
+    title: 'Webflow Landing Page',
+    tags: ['Webflow', 'Responsive'],
+    image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop',
   },
   {
     id: 3,
-    title: 'Aurora',
-    tags: ['Branding', 'Mobile App'],
-    image: 'https://i.pinimg.com/1200x/f3/12/ee/f312eeb711678de7bede2ac730a741e8.jpg',
+    title: 'Wix Business Site',
+    tags: ['Wix', 'Content'],
+    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=600&fit=crop',
   },
 ]
 

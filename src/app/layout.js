@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Shahzaib | CMS Developer & Designer",
-  description: "Passionate CMS Developer and designer crafting beautiful digital experiences.",
+  title: "Shahzaib | CMS & Web Developer",
+  description: "CMS developer based in Karachi, Pakistan. I build and maintain clean, fast websites with WordPress, Webflow, Wix, Adobe Experience Manager, and custom CMS solutions.",
 };
 
 export default function RootLayout({ children }) {

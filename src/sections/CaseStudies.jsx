@@ -3,42 +3,42 @@ import React from 'react'
 const caseStudies = [
   {
     id: 1,
-    category: 'E-Commerce Growth',
-    title: 'Zest Skincare',
-    desc: 'Complete digital transformation for a local skincare brand. Built a high-converting Shopify store, shot premium product photography, and scaled Meta Ads to 6-figure monthly revenue.',
-    image: 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&h=600&fit=crop',
+    category: 'CMS Migration',
+    title: 'Corporate Website Migration',
+    desc: 'Migrated a business site to WordPress with a custom theme and simplified content management for the client.',
+    image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=600&fit=crop',
     stats: [
-      { value: '340%', label: 'Revenue Increase' },
-      { value: '8.2×', label: 'ROAS' },
-      { value: '50K+', label: 'Orders' },
+      { value: 'WordPress', label: 'Platform' },
+      { value: 'Custom', label: 'Theme' },
+      { value: 'Content', label: 'Workflow' },
     ],
-    tags: ['Web Design', 'Meta Ads', 'Photography'],
+    tags: ['WordPress', 'CMS Migration', 'Theme Customization'],
     featured: true,
   },
   {
     id: 2,
-    category: 'Brand Identity',
-    title: 'Luxe Motors',
-    desc: 'Full brand overhaul for a premium car detailing studio. Logo system, brand guidelines, social content strategy, and Google Ads that dominate local search.',
-    image: 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&h=600&fit=crop',
+    category: 'Site Build',
+    title: 'Webflow Landing Page',
+    desc: 'Built a responsive Webflow landing page designed for easy edits and quick deployment.',
+    image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop',
     stats: [
-      { value: '-52%', label: 'Cost Per Lead' },
-      { value: '12K+', label: 'Monthly Leads' },
+      { value: 'Webflow', label: 'Platform' },
+      { value: 'Responsive', label: 'Design' },
     ],
-    tags: ['Branding', 'Google Ads', 'Social Media'],
+    tags: ['Webflow', 'Responsive', 'Content Management'],
     featured: false,
   },
   {
     id: 3,
-    category: 'SaaS Launch',
-    title: 'Finova App',
-    desc: 'End-to-end launch for a fintech startup. UI/UX design, explainer video production, landing page development, and performance marketing across Meta & Google.',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop',
+    category: 'Support',
+    title: 'Ongoing CMS Maintenance',
+    desc: 'Provided ongoing updates, plugin support, and performance tuning for a CMS-powered website.',
+    image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop',
     stats: [
-      { value: '2M+', label: 'Video Reach' },
-      { value: '25K', label: 'App Downloads' },
+      { value: 'Support', label: 'Maintenance' },
+      { value: 'Updates', label: 'Plugin Work' },
     ],
-    tags: ['UI/UX', 'Video Production', 'Meta Ads'],
+    tags: ['Maintenance', 'Plugin Support', 'Performance'],
     featured: false,
   },
 ]
@@ -59,27 +59,22 @@ function CaseStudies() {
             </h2>
           </div>
           <p className="font-['Inter-regular'] text-white/40 text-sm md:text-base leading-relaxed max-w-sm">
-            Real results for real brands. Every project is a story of strategy, execution, and growth.
+            Practical CMS projects built for maintainability, performance, and easier content updates.
           </p>
         </div>
 
         {/* Featured Case Study */}
         <a href="#" className="group relative block w-full aspect-[16/9] md:aspect-[21/9] rounded-2xl overflow-hidden mb-4 md:mb-5">
-          {/* Image */}
           <img 
             src={caseStudies[0].image} 
             alt={caseStudies[0].title}
             className="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
-          
-          {/* Gradient Overlay */}
           <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-t from-black via-black/60 to-black/20" />
           <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-black/50 to-transparent" />
 
-          {/* Content */}
           <div className="absolute bottom-0 left-0 w-full p-6 md:p-10 lg:p-12">
             <div className="max-w-2xl">
-              {/* Tags */}
               <div className="flex items-center gap-2 mb-4">
                 <span className="font-['Inter-regular'] text-white/40 text-[10px] tracking-[0.15em] uppercase">
                   {caseStudies[0].category}
@@ -89,18 +84,12 @@ function CaseStudies() {
                   Featured
                 </span>
               </div>
-
-              {/* Title */}
               <h3 className="font-['c'] text-white text-3xl md:text-4xl lg:text-5xl tracking-tight mb-3">
                 {caseStudies[0].title}
               </h3>
-
-              {/* Description */}
               <p className="font-['Inter-regular'] text-white/50 text-sm md:text-base leading-relaxed mb-6 max-w-lg hidden md:block">
                 {caseStudies[0].desc}
               </p>
-
-              {/* Stats */}
               <div className="flex items-center gap-8 md:gap-10">
                 {caseStudies[0].stats.map((stat, i) => (
                   <div key={i}>
@@ -114,15 +103,12 @@ function CaseStudies() {
                 ))}
               </div>
             </div>
-
-            {/* Arrow */}
             <div className="absolute bottom-6 right-6 md:bottom-10 md:right-10 lg:bottom-12 lg:right-12 w-12 h-12 rounded-full border border-white/20 flex items-center justify-center group-hover:bg-white group-hover:border-white transition-all duration-500">
               <span className="text-white text-lg group-hover:text-black transition-colors duration-500">→</span>
             </div>
           </div>
         </a>
 
-        {/* Bottom Grid - 2 Case Studies */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
           {caseStudies.slice(1).map((study) => (
             <a 
@@ -130,34 +116,22 @@ function CaseStudies() {
               href="#"
               className="group relative w-full aspect-[4/3] rounded-2xl overflow-hidden"
             >
-              {/* Image */}
               <img 
                 src={study.image} 
                 alt={study.title}
                 className="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
-              
-              {/* Gradient Overlay */}
               <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
-
-              {/* Content */}
               <div className="absolute bottom-0 left-0 w-full p-6 md:p-8">
-                {/* Category */}
                 <span className="font-['Inter-regular'] text-white/40 text-[10px] tracking-[0.15em] uppercase block mb-3">
                   {study.category}
                 </span>
-
-                {/* Title */}
                 <h3 className="font-['c'] text-white text-2xl md:text-3xl tracking-tight mb-3">
                   {study.title}
                 </h3>
-
-                {/* Description */}
                 <p className="font-['Inter-regular'] text-white/40 text-sm leading-relaxed mb-5 max-w-sm hidden md:block">
                   {study.desc}
                 </p>
-
-                {/* Stats */}
                 <div className="flex items-center gap-6 md:gap-8">
                   {study.stats.map((stat, i) => (
                     <div key={i}>
@@ -171,8 +145,6 @@ function CaseStudies() {
                   ))}
                 </div>
               </div>
-
-              {/* Hover Arrow */}
               <div className="absolute top-6 right-6 w-10 h-10 rounded-full border border-white/20 flex items-center justify-center opacity-0 group-hover:opacity-100 group-hover:bg-white group-hover:border-white transition-all duration-500">
                 <span className="text-white text-sm group-hover:text-black transition-colors duration-500">→</span>
               </div>
@@ -180,7 +152,6 @@ function CaseStudies() {
           ))}
         </div>
 
-        {/* View All Link */}
         <div className="mt-14 md:mt-20 text-center">
           <a 
             href="#work"

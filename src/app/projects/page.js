@@ -5,62 +5,62 @@ import Footer from "@/sections/Footer";
 
 export const metadata = {
   title: "Projects | Shahzaib",
-  description: "Explore my latest projects and case studies.",
+  description: "Examples of CMS and website projects focused on WordPress, Webflow, Wix, Adobe Experience Manager, and maintenance work.",
 };
 
 const projects = [
   {
     id: 1,
-    category: "E-Commerce",
-    title: "Luxury Fashion Store",
-    desc: "Complete redesign and optimization of a Shopify store with custom theme development, product photography integration, and conversion optimization strategies.",
-    image: "https://i.pinimg.com/736x/dc/5f/c6/dc5fc6a1b01f06e6e2be38d5a345136d.jpg",
-    tags: ["Shopify", "E-Commerce", "UI/UX"],
+    category: "WordPress",
+    title: "WordPress Site Build",
+    desc: "Built a WordPress website with custom templates and a streamlined content workflow.",
+    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=600&fit=crop",
+    tags: ["WordPress", "Custom Theme", "CMS"],
     link: "#",
   },
   {
     id: 2,
-    category: "Web Development",
-    title: "SaaS Platform",
-    desc: "Built a modern SaaS platform with custom WordPress theme, user management system, and integrated payment processing.",
-    image: "https://i.pinimg.com/1200x/c0/c0/09/c0c009cf166c59996310c17c5646eda8.jpg",
-    tags: ["WordPress", "Custom Development", "Payment Integration"],
+    category: "Webflow",
+    title: "Webflow Landing Page",
+    desc: "Created a responsive Webflow page designed for easy updates and fast delivery.",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop",
+    tags: ["Webflow", "Responsive", "Content"],
     link: "#",
   },
   {
     id: 3,
-    category: "Brand Design",
-    title: "Digital Agency Rebrand",
-    desc: "Complete brand identity redesign including logo, color palette, typography system, and website overhaul.",
-    image: "https://i.pinimg.com/1200x/f3/12/ee/f312eeb711678de7bede2ac730a741e8.jpg",
-    tags: ["Branding", "Web Design", "Identity"],
+    category: "Wix",
+    title: "Wix Business Website",
+    desc: "Delivered a clean business site on Wix with a polished layout and mobile-ready design.",
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=600&fit=crop",
+    tags: ["Wix", "Layout", "Mobile-Friendly"],
     link: "#",
   },
   {
     id: 4,
-    category: "Mobile App",
-    title: "Fitness Tracking App",
-    desc: "UI/UX design for a mobile app focused on fitness tracking with beautiful data visualization and intuitive navigation.",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
-    tags: ["Mobile App", "UI/UX", "Design System"],
+    category: "AEM",
+    title: "AEM Page Integration",
+    desc: "Implemented Adobe Experience Manager components and page structure for a reliable editorial workflow.",
+    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&h=600&fit=crop",
+    tags: ["AEM", "Editorial", "CMS"],
     link: "#",
   },
   {
     id: 5,
-    category: "WordPress",
-    title: "Corporate Website",
-    desc: "Built a scalable WordPress site for a corporate client with custom post types, advanced search functionality, and SEO optimization.",
-    image: "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&h=600&fit=crop",
-    tags: ["WordPress", "Corporate", "SEO"],
+    category: "Maintenance",
+    title: "CMS Support Package",
+    desc: "Provided ongoing updates, plugin fixes, and performance tuning for a live website.",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop",
+    tags: ["Support", "Updates", "Performance"],
     link: "#",
   },
   {
     id: 6,
-    category: "Photography",
-    title: "Product Photography Suite",
-    desc: "Professional product photography and retouching for an e-commerce brand, featuring lifestyle and studio shots.",
-    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&h=600&fit=crop",
-    tags: ["Photography", "Product Shoots", "Retouching"],
+    category: "Custom CMS",
+    title: "Custom CMS Development",
+    desc: "Built a custom content management environment tailored to the client’s publishing process.",
+    image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&h=600&fit=crop",
+    tags: ["Custom CMS", "Workflow", "Maintenance"],
     link: "#",
   },
 ];
@@ -74,7 +74,7 @@ export default function ProjectsPage() {
           <SectionHeader
             label="Recent Work"
             title="My Projects"
-            description="A selection of recent projects showcasing my skills in web development, design, and digital strategy."
+            description="A selection of CMS and website projects that reflect practical development, custom content workflows, and reliable site builds."
           />
         </div>
       </section>
@@ -83,23 +83,18 @@ export default function ProjectsPage() {
       <section className="w-full bg-black py-24 md:py-32 px-6 md:px-10">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {projects.map((project, index) => (
+            {projects.map((project) => (
               <a
                 key={project.id}
                 href={project.link}
                 className="group relative w-full aspect-[4/5] md:aspect-square rounded-2xl overflow-hidden"
               >
-                {/* Image */}
                 <img
                   src={project.image}
                   alt={project.title}
                   className="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-
-                {/* Gradient Overlay */}
                 <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
-
-                {/* Content */}
                 <div className="absolute bottom-0 left-0 w-full p-6 md:p-8">
                   <span className="inline-block font-['Inter-regular'] text-[#fff]/50 text-[10px] tracking-wide mb-3 px-3 py-1 border border-white/20 rounded-full">
                     {project.category}
@@ -131,7 +126,7 @@ export default function ProjectsPage() {
             Interested in seeing more?
           </h3>
           <p className="font-['Inter-regular'] text-white/40 text-base md:text-lg mb-10">
-            I have many more projects in my portfolio. Let me know if you'd like to discuss a specific type of project or industry.
+            I work across WordPress, Webflow, Wix, Adobe Experience Manager, and custom CMS projects. Reach out to discuss your next site.
           </p>
           <OutlineButton href="/contact">View More or Inquire</OutlineButton>
         </div>
@@ -141,3 +136,4 @@ export default function ProjectsPage() {
     </PageContainer>
   );
 }
+

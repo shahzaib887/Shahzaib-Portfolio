@@ -8,7 +8,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <Image
           src="https://ik.imagekit.io/ili57xm9v/porfolio%20shahzaib/shahzaib%204.jpeg"
-          alt="Shahzaib Farhan"
+          alt="Shahzaib Khan"
           fill
           className="object-cover object-[center_30%] opacity-80 "
         />
@@ -25,7 +25,7 @@ export default function Hero() {
             <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl xl:text-9xl leading-[0.95]  tracking-[-0.04em] text-white">
               Shahzaib
               <br />
-              <span className="text-white">Farhan</span>
+              <span className="text-white">Khan</span>
             </h1>
           </div>
 
@@ -34,26 +34,37 @@ export default function Hero() {
             style={{ animationDelay: "0.6s", animationFillMode: "forwards" }}
           >
             <h2 className="text-white text-lg sm:text-xl lg:text-2xl font-[Inter-regular] leading-tight">
-              I am a passionate CMS Developer with experience in building,
-              customizing, and managing websites using modern technologies.
+              CMS & Web Developer Who Builds Clean, Fast, and Scalable Websites
             </h2>
 
             <p className="text-white/60 text-sm sm:text-base leading-tight">
-              Specializing in WordPress, Shopify, and custom CMS solutions. I
-              create digital experiences that blend functionality with stunning
-              visual design. Every project is crafted with attention to detail
-              and a focus on user experience.
+              I design, customize, and maintain modern websites using WordPress and other CMS platforms. My focus is on responsive design, performance, usability, and smooth digital experiences.
             </p>
 
-            <div className="flex flex-wrap gap-2 sm:gap-3 mt-2">
+            <div className="flex flex-wrap gap-3 mt-4">
+              <a
+                href="/projects"
+                className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-white text-black text-sm font-semibold hover:bg-white/90 transition-all duration-300"
+              >
+                View My Work
+              </a>
+              <a
+                href="/contact"
+                className="inline-flex items-center justify-center px-6 py-3 rounded-full border border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-all duration-300"
+              >
+                Contact Me
+              </a>
+            </div>
+
+            <div className="flex flex-wrap gap-2 sm:gap-3 mt-4">
               <span className="px-3 py-1.5 sm:px-4 sm:py-2 border border-white/20 rounded-full text-white/80 text-xs sm:text-sm backdrop-blur-sm">
-                CMS Developer
+                WordPress
               </span>
               <span className="px-3 py-1.5 sm:px-4 sm:py-2 border border-white/20 rounded-full text-white/80 text-xs sm:text-sm backdrop-blur-sm">
-                Photographer
+                Webflow
               </span>
               <span className="px-3 py-1.5 sm:px-4 sm:py-2 border border-white/20 rounded-full text-white/80 text-xs sm:text-sm backdrop-blur-sm">
-                UI Designer
+                Adobe Experience Manager
               </span>
             </div>
           </div>

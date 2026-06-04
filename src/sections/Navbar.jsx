@@ -174,10 +174,10 @@ const Navbar = () => {
               Get in Touch
             </span>
             <a
-              href="mailto:hello@shahzan.com"
+              href="mailto:shahzaibshazzo@gmail.com"
               className="text-white hover:text-white/80 transition-colors duration-300"
             >
-              hello@shahzan.com
+              shahzaibshazzo@gmail.com
             </a>
           </div>
         </div>

@@ -46,9 +46,9 @@ export default function ContactPage() {
       <section className="w-full bg-black pt-32 md:pt-40 pb-24 md:pb-32 px-6 md:px-10">
         <div className="max-w-5xl mx-auto">
           <SectionHeader
-            label="Get In Touch"
+            label="Let’s Build Something Useful"
             title="Contact"
-            description="Have a project in mind? Let's discuss how we can work together."
+            description="Have a project in mind or need support with your website? I am available for CMS development, customization, maintenance, and performance-focused web work."
           />
         </div>
       </section>
@@ -69,10 +69,10 @@ export default function ContactPage() {
                     Email
                   </p>
                   <a
-                    href="mailto:hello@shahzan.com"
+                    href="mailto:shahzaibshazzo@gmail.com"
                     className="font-['Inter-regular'] text-white text-sm hover:text-white/80 transition-colors duration-300"
                   >
-                    hello@shahzan.com
+                    shahzaibshazzo@gmail.com
                   </a>
                 </div>
 
@@ -80,12 +80,20 @@ export default function ContactPage() {
                   <p className="font-['Inter-regular'] text-white/40 text-xs tracking-widest uppercase mb-2">
                     Phone
                   </p>
-                  <a
-                    href="tel:+923001234567"
-                    className="font-['Inter-regular'] text-white text-sm hover:text-white/80 transition-colors duration-300"
-                  >
-                    +92 (300) 123-4567
-                  </a>
+                  <div className="space-y-2 text-sm">
+                    <a
+                      href="tel:+923242626476"
+                      className="font-['Inter-regular'] text-white hover:text-white/80 transition-colors duration-300 block"
+                    >
+                      03242626476
+                    </a>
+                    <a
+                      href="tel:+923702439736"
+                      className="font-['Inter-regular'] text-white hover:text-white/80 transition-colors duration-300 block"
+                    >
+                      03702439736
+                    </a>
+                  </div>
                 </div>
 
                 <div>
@@ -99,21 +107,16 @@ export default function ContactPage() {
 
                 <div>
                   <p className="font-['Inter-regular'] text-white/40 text-xs tracking-widest uppercase mb-3">
-                    Follow
+                    LinkedIn
                   </p>
-                  <div className="flex gap-4">
-                    {["Twitter", "Instagram", "LinkedIn", "Dribbble"].map(
-                      (social) => (
-                        <a
-                          key={social}
-                          href="#"
-                          className="font-['Inter-regular'] text-white/40 text-xs hover:text-white/80 transition-colors duration-300"
-                        >
-                          {social}
-                        </a>
-                      )
-                    )}
-                  </div>
+                  <a
+                    href="https://www.linkedin.com/in/shahzaib-khan-08004032a"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="font-['Inter-regular'] text-white text-sm hover:text-white/80 transition-colors duration-300"
+                  >
+                    shahzaib-khan-08004032a
+                  </a>
                 </div>
               </div>
             </div>
@@ -233,21 +236,21 @@ export default function ContactPage() {
               {[
                 {
                   icon: "💬",
-                  title: "Chat on WhatsApp",
-                  description: "For quick questions and urgent matters",
-                  link: "https://wa.me/923001234567",
+                  title: "Phone Support",
+                  description: "Quick questions and project coordination",
+                  link: "tel:+923242626476",
                 },
                 {
                   icon: "📧",
                   title: "Email Me",
                   description: "For detailed project discussions",
-                  link: "mailto:hello@shahzan.com",
+                  link: "mailto:shahzaibshazzo@gmail.com",
                 },
                 {
-                  icon: "🤝",
-                  title: "Schedule a Call",
-                  description: "Let's discuss your project in detail",
-                  link: "#",
+                  icon: "🔗",
+                  title: "LinkedIn",
+                  description: "Connect for project updates and professional inquiries",
+                  link: "https://www.linkedin.com/in/shahzaib-khan-08004032a",
                 },
               ].map((method, i) => (
                 <a

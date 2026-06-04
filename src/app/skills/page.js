@@ -4,78 +4,31 @@ import Footer from "@/sections/Footer";
 
 export const metadata = {
   title: "Skills | Shahzaib",
-  description: "My technical skills and expertise.",
+  description: "Core CMS and web development skills with a focus on WordPress, Webflow, Wix, Adobe Experience Manager, and custom CMS development.",
 };
 
 export default function SkillsPage() {
   const skillCategories = [
     {
-      category: "Frontend Development",
+      category: "Core Skills",
       skills: [
-        "HTML5 & CSS3",
-        "JavaScript (ES6+)",
-        "React.js",
-        "Next.js",
-        "Tailwind CSS",
-        "Responsive Design",
-        "Web Performance",
-      ],
-    },
-    {
-      category: "CMS & Platforms",
-      skills: [
-        "WordPress",
-        "Shopify",
-        "WooCommerce",
+        "Web Content Management",
+        "Adobe Experience Manager",
         "Custom CMS Development",
-        "Theme Development",
-        "Plugin Development",
+        "WordPress Development",
+        "Webflow",
+        "Wix",
       ],
     },
     {
-      category: "Design & UX",
+      category: "Technical Strengths",
       skills: [
-        "UI/UX Design",
-        "Figma",
-        "Adobe XD",
-        "Prototyping",
-        "Design Systems",
-        "User Research",
-        "Wireframing",
-      ],
-    },
-    {
-      category: "Backend & Tools",
-      skills: [
-        "Node.js",
-        "PHP",
-        "Database Design",
-        "API Development",
-        "Git & GitHub",
-        "Vercel & Deployment",
-        "SEO Optimization",
-      ],
-    },
-    {
-      category: "Photography",
-      skills: [
-        "Product Photography",
-        "Lighting & Composition",
-        "Photo Retouching",
-        "Lightroom & Photoshop",
-        "Studio Setup",
-        "Lifestyle Photography",
-      ],
-    },
-    {
-      category: "Business Skills",
-      skills: [
-        "Project Management",
-        "Client Communication",
-        "Problem Solving",
-        "Attention to Detail",
-        "Time Management",
-        "Strategic Thinking",
+        "Responsive layout development",
+        "Theme customization",
+        "Plugin support",
+        "Performance improvement",
+        "Cross-browser compatibility",
+        "CMS maintenance",
       ],
     },
   ];
@@ -88,7 +41,7 @@ export default function SkillsPage() {
           <SectionHeader
             label="Technical & Creative"
             title="My Skills"
-            description="A comprehensive overview of my technical expertise and professional capabilities."
+            description="Core CMS development skills and technical strengths focused on WordPress, Webflow, Wix, Adobe Experience Manager, and custom CMS work."
           />
         </div>
       </section>
@@ -130,12 +83,10 @@ export default function SkillsPage() {
 
           <div className="space-y-8">
             {[
-              { skill: "Web Development & React", level: "Advanced", percentage: 95 },
-              { skill: "UI/UX Design", level: "Advanced", percentage: 90 },
               { skill: "WordPress & CMS", level: "Expert", percentage: 98 },
-              { skill: "E-Commerce Development", level: "Advanced", percentage: 92 },
-              { skill: "Product Photography", level: "Professional", percentage: 88 },
-              { skill: "Branding & Strategy", level: "Intermediate", percentage: 85 },
+              { skill: "Adobe Experience Manager", level: "Advanced", percentage: 92 },
+              { skill: "Responsive Design", level: "Advanced", percentage: 94 },
+              { skill: "Performance Optimization", level: "Advanced", percentage: 90 },
             ].map((item, i) => (
               <div key={i}>
                 <div className="flex items-center justify-between mb-3">
@@ -168,34 +119,9 @@ export default function SkillsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               {
-                title: "WordPress Advanced Developer",
-                issuer: "WordPress Certification Program",
-                year: "2023",
-              },
-              {
-                title: "UI/UX Design Fundamentals",
-                issuer: "Nielsen Norman Group",
-                year: "2023",
-              },
-              {
-                title: "E-Commerce Mastery",
-                issuer: "Shopify Academy",
-                year: "2022",
-              },
-              {
-                title: "Full Stack Web Development",
-                issuer: "Udacity",
-                year: "2021",
-              },
-              {
-                title: "Bachelor's Degree in Computer Science",
-                issuer: "University of Technology",
-                year: "2020",
-              },
-              {
-                title: "Professional Photography Certificate",
-                issuer: "Photography Institute",
-                year: "2021",
+                title: "Aaqa College",
+                issuer: "Computer Information Technology / Computer Science",
+                year: "July 2024 – November 2026",
               },
             ].map((cert, i) => (
               <div key={i} className="p-6 md:p-8 rounded-2xl border border-white/[0.06] bg-white/[0.02]">

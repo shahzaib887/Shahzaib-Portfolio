@@ -10,51 +10,51 @@ export const metadata = {
 export default function ExperiencePage() {
   const experiences = [
     {
-      year: "2023 - Present",
-      title: "Senior Developer",
-      company: "Digital Solutions Inc.",
+      year: "December 2024 – Present",
+      title: "CMS Developer",
+      company: "HashOne Global",
       description:
-        "Leading web development projects for enterprise clients, managing teams, and implementing cutting-edge technologies. Specializing in WordPress and Next.js applications.",
+        "Develop, customize, and maintain websites using WordPress and other CMS platforms. Design responsive layouts, create themes and plugins, and ensure compatibility across devices.",
       highlights: [
-        "Led 15+ successful projects for Fortune 500 companies",
-        "Managed a team of 5 developers",
-        "Improved performance by 40% across projects",
+        "Developed and maintained WordPress and CMS websites",
+        "Created custom themes and plugins for client projects",
+        "Improved cross-browser and cross-device compatibility",
       ],
     },
     {
-      year: "2021 - 2023",
-      title: "Full Stack Developer",
-      company: "Creative Agency Co.",
+      year: "May 2024 – Present",
+      title: "CMS Developer",
+      company: "Conquer",
       description:
-        "Developed custom websites and e-commerce solutions for diverse clients. Handled both frontend and backend development with a focus on user experience.",
+        "Build and customize WordPress websites tailored to client needs. Support theme and plugin development while optimizing performance and responsiveness.",
       highlights: [
-        "Built 30+ websites and e-commerce stores",
-        "Managed client relationships and project timelines",
-        "Implemented SEO strategies increasing traffic by 300%",
+        "Delivered client-focused WordPress solutions",
+        "Supported plugin and theme updates",
+        "Provided ongoing troubleshooting and maintenance",
       ],
     },
     {
-      year: "2020 - 2021",
-      title: "Web Designer & Developer",
-      company: "Startup Hub",
+      year: "March 2023 – October 2024",
+      title: "Junior CMS Developer",
+      company: "beforward.jp",
       description:
-        "Worked on UI/UX design and frontend development for a fast-growing startup. Created design systems and responsive web interfaces.",
+        "Developed and maintained sites using WordPress and CMS platforms. Customized layouts, improved performance, and collaborated with cross-functional teams.",
       highlights: [
-        "Designed and developed MVP landing pages",
-        "Created comprehensive design system",
-        "Collaborated with product team on feature releases",
+        "Managed WordPress and CMS-based website updates",
+        "Optimized themes, plugins, and site performance",
+        "Ensured secure and compatible website releases",
       ],
     },
     {
-      year: "2019 - 2020",
-      title: "Junior Developer",
-      company: "Tech Solutions",
+      year: "January 2023 – Present",
+      title: "Freelance CMS Developer",
+      company: "Qtexh",
       description:
-        "Started my career learning full-stack development. Worked on WordPress themes, basic e-commerce projects, and client support.",
+        "Freelance CMS work focused on website customization, content handling, and development support.",
       highlights: [
-        "Maintained 50+ WordPress installations",
-        "Developed custom plugins and themes",
-        "Provided technical support to clients",
+        "Supported WordPress and custom CMS projects",
+        "Handled content updates and feature enhancements",
+        "Delivered responsive, maintainable websites",
       ],
     },
   ];
@@ -67,7 +67,7 @@ export default function ExperiencePage() {
           <SectionHeader
             label="Professional Journey"
             title="Experience"
-            description="A timeline of my professional growth, achievements, and key milestones in my career."
+            description="Work history and roles focused on WordPress, CMS customization, and website maintenance."
           />
         </div>
       </section>
@@ -141,10 +141,10 @@ export default function ExperiencePage() {
         <div className="max-w-5xl mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
             {[
-              { value: "5+", label: "Years of Experience" },
-              { value: "100+", label: "Projects Completed" },
-              { value: "50+", label: "Happy Clients" },
               { value: "4", label: "Companies Worked At" },
+              { value: "4", label: "Roles Covered" },
+              { value: "3+", label: "CMS Platforms" },
+              { value: "Ongoing", label: "Freelance & Support" },
             ].map((stat, i) => (
               <div key={i} className="text-center">
                 <span className="font-['c'] text-white text-3xl md:text-4xl tracking-tight block">

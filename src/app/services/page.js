@@ -4,46 +4,46 @@ import Footer from "@/sections/Footer";
 
 export const metadata = {
   title: "Services | Shahzaib",
-  description: "Services I offer including web development, design, and digital solutions.",
+  description: "CMS development and support services for WordPress, Webflow, Wix, Adobe Experience Manager, and custom CMS projects.",
 };
 
 export default function ServicesPage() {
   const services = [
     {
-      icon: "🚀",
-      title: "Web Development",
-      description: "Custom websites and web applications built with modern technologies. Responsive, fast, and SEO-optimized.",
-      features: ["WordPress Development", "Custom CMS", "E-Commerce Stores", "Web Applications"],
+      icon: "🧩",
+      title: "CMS Development",
+      description: "I build and customize websites on WordPress and other CMS platforms based on project requirements.",
+      features: ["WordPress", "Webflow", "Wix", "Adobe Experience Manager"],
     },
     {
       icon: "🎨",
-      title: "UI/UX Design",
-      description: "Beautiful and intuitive interface designs that users love. From wireframes to high-fidelity prototypes.",
-      features: ["Wireframing", "Prototyping", "Design Systems", "Responsive Design"],
+      title: "Theme Customization",
+      description: "I create and modify themes to match brand identity, layout goals, and content structure.",
+      features: ["Theme setup", "Layout adjustments", "Custom templates", "Brand consistency"],
     },
     {
-      icon: "🛍️",
-      title: "E-Commerce Solutions",
-      description: "Complete e-commerce setup and optimization. Shopify, WordPress WooCommerce, and custom solutions.",
-      features: ["Shopify Store Setup", "Product Optimization", "Payment Integration", "Conversion Optimization"],
+      icon: "🔌",
+      title: "Plugin Support",
+      description: "I support plugin-related work to extend functionality and improve site behavior.",
+      features: ["Plugin configuration", "Troubleshooting", "Compatibility checks", "Feature extensions"],
     },
     {
-      icon: "📸",
-      title: "Photography",
-      description: "Professional product and lifestyle photography that showcases your brand beautifully.",
-      features: ["Product Photography", "Lifestyle Shots", "Photo Retouching", "Photography Direction"],
-    },
-    {
-      icon: "🎯",
-      title: "Brand Strategy",
-      description: "Comprehensive branding solutions from concept to execution. Build a strong, memorable brand identity.",
-      features: ["Logo Design", "Brand Guidelines", "Visual Identity", "Brand Messaging"],
+      icon: "📱",
+      title: "Responsive Design",
+      description: "I make sure websites adapt properly to desktop, tablet, and mobile screens.",
+      features: ["Mobile-first layouts", "Cross-device testing", "Flexible grids", "Touch-friendly UX"],
     },
     {
       icon: "⚡",
       title: "Performance Optimization",
-      description: "Speed up your website and improve user experience. Technical SEO and performance audits.",
-      features: ["Speed Optimization", "SEO Audit", "Core Web Vitals", "Analytics Setup"],
+      description: "I improve speed, structure, and usability to create smoother browsing experiences.",
+      features: ["Fast loading", "Code refinement", "Asset optimization", "Performance checks"],
+    },
+    {
+      icon: "🛠️",
+      title: "Maintenance and Support",
+      description: "I provide ongoing updates, troubleshooting, and content-related support for CMS-based websites.",
+      features: ["Site updates", "Issue resolution", "Content support", "Security checks"],
     },
   ];
 
@@ -55,7 +55,7 @@ export default function ServicesPage() {
           <SectionHeader
             label="What I Offer"
             title="Services"
-            description="A comprehensive range of digital services to help your business grow and succeed online."
+            description="Services focused on CMS development, customization, and website reliability across WordPress and other platforms."
           />
         </div>
       </section>
